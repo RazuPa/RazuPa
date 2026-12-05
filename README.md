@@ -4,7 +4,7 @@ IT Security and Software Testing student at Dalarna University, based in Falun, 
 I build things to learn how they work, and how they break.
 
 - 🌐 Portfolio: [razmuspalsson.com](https://www.razmuspalsson.com)
-- 💼 LinkedIn: [Razmus Pålsson](https://www.linkedin.com/in/razmus-palsson-220278ba/)
+- 💼 LinkedIn: [Razmus Pålsson](https://www.linkedin.com/in/razmuspalsson/)
 - ☁️ Leading the AWS Student Builder Group at Dalarna University
 - 🔎 Looking for internships, summer jobs and part-time roles in IT: security, support, system administration, operations or cloud
 
