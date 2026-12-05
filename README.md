@@ -14,7 +14,7 @@ I build things to learn how they work, and how they break.
 |---|---|---|
 | [Portfolio site](https://github.com/RazuPa/Razupa.github.io) | My personal site with projects and CV | HTML, CSS, JavaScript |
 | [SystemPulse](https://github.com/RazuPa/SystemPulse) | Monitoring dashboard for service health, incidents, uptime and response times ([live demo](https://razupa.github.io/SystemPulse/)) | React, TypeScript, Express, SQLite |
-| [JavaProjects](https://github.com/RazuPa/JavaProjects) | Interactive browser versions of my Java programs: ATM, calculator, dice game, RPG battle and more | HTML, JavaScript |
+| [JavaProjects](https://github.com/RazuPa/JavaProjects) | Interactive browser demos of beginner programs: ATM, calculator, dice game, RPG battle and more | HTML, JavaScript |
 | [QRGenerator](https://github.com/RazuPa/QRGenerator) | Browser tool that creates QR codes and places them on pages of an uploaded PDF | JavaScript, pdf-lib, pdf.js |
 
 ## What I work with
