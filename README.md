@@ -20,6 +20,6 @@ I build things to learn how they work, and how they break.
 ## What I work with
 
 **Security:** least privilege, sandboxing, input validation, risk registers
-**Code:** Python, TypeScript, JavaScript, Java, HTML/CSS
+**Code:** Python, TypeScript, JavaScript, HTML/CSS
 **Environment:** Linux (Fedora), Podman, systemd, Git
 **Learning next:** Active Directory, Entra ID, Microsoft 365, Jira, ServiceNow
